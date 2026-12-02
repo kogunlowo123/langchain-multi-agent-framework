@@ -1,0 +1,21 @@
+name: Feature request
+description: Suggest a new agent, tool, memory backend or orchestration pattern
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Which component (supervisor, agents, tools, memory, config) and how.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered

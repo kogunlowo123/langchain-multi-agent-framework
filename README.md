@@ -77,7 +77,7 @@ graph TB
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-org/langchain-multi-agent-framework.git
+git clone https://github.com/kogunlowo123/langchain-multi-agent-framework.git
 cd langchain-multi-agent-framework
 
 # Create and activate a virtual environment
@@ -218,3 +218,11 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for detai
 ## Architecture
 
 ![Architecture diagram](docs/architecture.svg)
+
+## Contributing and support
+
+- Bugs and feature ideas: open an issue using the templates.
+- Security reports: see [SECURITY.md](SECURITY.md). Please do not open public issues for vulnerabilities.
+- How to contribute: see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Maintained by [Citadel Cloud Management](https://www.citadelcloudmanagement.com).

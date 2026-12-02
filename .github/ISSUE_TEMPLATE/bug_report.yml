@@ -1,0 +1,46 @@
+name: Bug report
+description: Something in the framework or an example does not work as documented
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: The smallest script or command that shows the problem (for example, which file under examples/).
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: dropdown
+    id: provider
+    attributes:
+      label: LLM provider
+      options:
+        - OpenAI
+        - Anthropic
+        - Azure OpenAI
+        - Other / not relevant
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Python version and package versions
+      placeholder: "python 3.11.9, langgraph 0.2.x, langchain 0.3.x"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / traceback (remove API keys)
+      render: shell

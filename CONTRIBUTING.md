@@ -57,6 +57,12 @@ pytest
 - Include steps to reproduce any bugs
 - For security vulnerabilities, see [SECURITY.md](SECURITY.md)
 
+## Licensing of contributions
+
+Contributions are accepted under the terms of this repository's [LICENSE](LICENSE) file.
+
+Note: the README and `pyproject.toml` currently say MIT, but the `LICENSE` file contains the *Citadel Cloud Management Source Available License*. That licence restricts redistribution and public forks. Until the maintainer reconciles the two, please open an issue, or email contact@citadelcloudmanagement.com (the address given in `LICENSE`), before you start substantial work.
+
 ## Code of Conduct
 
 Be respectful, inclusive, and constructive in all interactions.
